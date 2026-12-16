@@ -2,7 +2,7 @@
 
 **Python backend developer with a Linux operations background** · Cali, Colombia
 
-I build APIs and the servers they run on. Years of operating a large Unix fleet taught me to ship services that are easy to deploy, watch and recover: health checks, centralized logs, backups that have actually been restored, and tests that pass before anything goes out.
+I build APIs and the servers they run on. Years in Unix operations taught me to ship services that are easy to deploy, watch and recover: health checks, centralized logs, backups that have actually been restored, and tests that pass before anything goes out.
 
 ## Project experience
 
@@ -10,7 +10,7 @@ I build APIs and the servers they run on. Years of operating a large Unix fleet 
 Python backend for a data governance and BI product. Ingestion from ERP and CRM sources with rate-limit and retry handling, sample-based profiling of large tables, quality rules that need a second person to approve them, run lineage exposed through the API, and permission checks that keep each company's data isolated. Wrote the API test suite for the lineage work and ran a full backup restore drill to confirm no data was lost.
 
 **Server inventory and availability dashboard** · Unix operations, 2023 – 2026
-Internal tool for a team supporting 5,000+ Linux and Unix servers (RHEL, Oracle Linux, AIX, Solaris). It syncs the inventory from Ansible Tower and joins it with availability metrics for the shift report. FastAPI, Streamlit, Docker Compose. Day to day: incidents, patching, troubleshooting and Ansible and Python automation for that fleet.
+Internal tool for a Unix operations team that joins server inventory with availability metrics for the shift report. Day to day: incidents, patching, troubleshooting and automation.
 
 **Order management app for a healthcare distributor** · maintenance, 2023 – 2026
 Laravel + Vue application covering requests, sales, repairs, technical workflow and dispatch. Built the quality module and cut the main report's search from several seconds to milliseconds by reworking the query and adding indexes, checked against the previous results.
@@ -22,15 +22,15 @@ Admins upload and send invoices; clients check their account through a passwordl
 Replacement for a legacy CRM: accounts, contracts, billing, inventory, tickets and quotes with PDF output, plus a migration path for the old data. FastAPI, PostgreSQL, React and a job worker.
 
 **Monitoring and NOC tooling** · 2019 – 2023
-Alert bots, dashboards and reports in Python around Checkmk and Telegram, used to monitor about 100 business clients across on-prem and cloud (AWS, Azure).
+Alert bots, dashboards and reports in Python for monitoring business clients on-prem and in the cloud.
 
 ## Products I run
 
-- **[DAKKAM](https://dakkam.com)**: personal and household finance SaaS. Accounts, shared expenses, budgets, receipts, an AI assistant and chat bots. Django + DRF services over Redis Streams, React + TypeScript, Traefik.
+- **[DAKKAM](https://dakkam.com)**: personal and household finance SaaS. Accounts, shared expenses, budgets, receipts, an AI assistant and chat bots. Django and React.
 - **[DATIEN](https://datien.com.co)**: storefront and back office for my 3D printing business, with sales, invoicing, costing and payments. FastAPI, Vue, MongoDB.
 - **Online store base**: reusable store for small shops. FastAPI + PostgreSQL core, Astro storefront with Vue islands, and ports and adapters for POS, payments, shipping and messaging.
 - **NotiTeam**: multi-tenant app for teams (FastAPI + React) with members, a shared fund, events, polls and reminders over WhatsApp and email.
-- **Self-hosted stack**: the servers behind all of the above. Docker, reverse proxy with automatic TLS, Prometheus, Grafana and Loki with alerting, and encrypted backups with tested restores.
+- **Self-hosted stack**: the servers behind all of the above, with monitoring, alerting and tested backups.
 - **AI-assisted dev workflow**: a skill for coding agents (Claude Code, Codex, opencode) that enforces research, a written plan, explicit approval, implementation, independent review and release, with tests run locally.
 
 Most of this lives in private repositories. Happy to walk through any of it in a call.
